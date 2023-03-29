@@ -1,1 +1,0 @@
-Aqui se colocan los requisitos 
