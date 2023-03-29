@@ -1,1 +1,0 @@
-¡Bienvenidos a la wiki del Proyecto-Web-2!
