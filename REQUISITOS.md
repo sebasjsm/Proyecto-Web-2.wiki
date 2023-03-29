@@ -1,1 +1,0 @@
-Aca se designan los requisitos del proyecto 
